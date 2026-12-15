@@ -1,11 +1,21 @@
 {
     "name": "thelia/hook-toolbar-module",
-    "license": "LGPL-3.0+",
+    "description": "Toolbar on the front-office for the administrator logged in to the back-office",
+    "license": "LGPL-3.0-or-later",
     "type": "thelia-module",
     "require": {
-        "thelia/installer": "~1.1"
+        "php": ">=8.3",
+        "thelia/installer": "^1.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
     },
     "extra": {
         "installer-name": "HookToolbar"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HookToolbar\\Tests\\": "Tests/"
+        }
     }
 }

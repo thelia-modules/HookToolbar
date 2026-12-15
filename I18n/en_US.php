@@ -1,16 +1,14 @@
 <?php
 
-return array(
+declare(strict_types=1);
+
+return [
     'Brands' => 'Brands',
     'Catalog' => 'Catalog',
-    'Clear caches' => 'Clear caches',
     'Configuration' => 'Configuration',
     'Coupons' => 'Coupons',
     'Customers' => 'Customers',
     'Export' => 'Export',
-    'Flush assets cache' => 'Flush assets cache',
-    'Flush images and documents cache' => 'Flush images and documents cache',
-    'Flush internal cache' => 'Flush internal cache',
     'Folders' => 'Folders',
     'Hi, %firstname %lastname' => 'Hi, %firstname %lastname',
     'Import' => 'Import',
@@ -24,4 +22,4 @@ return array(
     'Update content' => 'Update content',
     'Update folder' => 'Update folder',
     'Update product' => 'Update product',
-);
+];
